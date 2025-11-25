@@ -1,0 +1,23 @@
+# Node modules (यह सबसे महत्वपूर्ण)
+node_modules/
+
+# Environment variables (सेंसिटिव डेटा)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build folders (अगर प्रोडक्शन में बनती हैं)
+build/
+dist/
+
+# IDE files (अगर VS Code इस्तेमाल कर रहे हैं)
+.vscode/
+
+# MongoDB data (अगर लोकल डेटा है)
+data/
